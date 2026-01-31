@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Love ❤️</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Background Song -->
+  <audio id="bgSong" src="song.mp3" loop></audio>
+
+  <div class="container">
+
+    <!-- TOP BAR -->
+    <div class="topbar">
+      <span class="tag">For You ❤️</span>
+      <span id="count">1 / 12</span>
+    </div>
+
+    <!-- SLIDER -->
+    <div class="slider" id="slider">
+
+      <!-- Slide 1 -->
+      <section class="slide active">
+        <h1>Hey My Love ❤️</h1>
+        <p>Ye website sirf tumhare liye 😭✨</p>
+        <img src="photo.jpg" class="photo" alt="photo">
+        <p class="small">Tap anywhere to play song 🎶</p>
+      </section>
+
+      <!-- Slide 2 -->
+      <section class="slide">
+        <h1>You're Special 💎</h1>
+        <p>Jab tum hasti ho na... duniya beautiful lagti hai 🥺</p>
+      </section>
+
+      <!-- Slide 3 -->
+      <section class="slide">
+        <h1>My Favorite Person 🌙</h1>
+        <p>Din ho ya raat... tumhara khayal always 😌❤️</p>
+      </section>
+
+      <!-- Slide 4 -->
+      <section class="slide">
+        <h1>My Comfort 🫶</h1>
+        <p>Tum ho to sab easy lagta hai... warna kuch bhi nahi.</p>
+      </section>
+
+      <!-- Slide 5 -->
+      <section class="slide">
+        <h1>Little Memories ✨</h1>
+        <p>Small moments... but biggest feelings 💕</p>
+        <img src="photo.jpg" class="photo smallPhoto" alt="photo">
+      </section>
+
+      <!-- Slide 6 -->
+      <section class="slide">
+        <h1>I Promise 🤞</h1>
+        <p>I'll always choose you... again & again ❤️</p>
+      </section>
+
+      <!-- Slide 7 -->
+      <section class="slide">
+        <h1>Reasons I Love You 💘</h1>
+        <ul>
+          <li>Because you care</li>
+          <li>Because you're pure</li>
+          <li>Because you're mine 😭❤️</li>
+        </ul>
+      </section>
+
+      <!-- Slide 8 -->
+      <section class="slide">
+        <h1>Smile Please 😭✨</h1>
+        <p>Aaj bhi tumhara smile meri weakness hai 😌</p>
+      </section>
+
+      <!-- Slide 9 -->
+      <section class="slide">
+        <h1>Mini Gift 🎁</h1>
+        <p>Touch the heart for surprise 😳❤️</p>
+        <button class="heartBtn" onclick="showGift()">❤️</button>
+        <p id="giftText" class="giftText"></p>
+      </section>
+
+      <!-- Slide 10 -->
+      <section class="slide">
+        <h1>Forever ♾️</h1>
+        <p>Chahe kuch bhi ho... main tumhare saath hoon 💞</p>
+      </section>
+
+      <!-- Slide 11 -->
+      <section class="slide">
+        <h1>One Last Thing 🥺</h1>
+        <p>You're not just my love... you're my home 🏡❤️</p>
+      </section>
+
+      <!-- Slide 12 -->
+      <section class="slide last">
+        <h1>I Love You ❤️</h1>
+        <p>Ab bas ek baar kehdo...</p>
+        <h2 class="big">"Mujhe bhi" 😭💘</h2>
+        <button class="restart" onclick="restart()">Replay 🔁</button>
+      </section>
+
+    </div>
+
+    <!-- NAV BUTTONS -->
+    <div class="nav">
+      <button onclick="prevSlide()">⬅</button>
+      <button onclick="nextSlide()">➡</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
